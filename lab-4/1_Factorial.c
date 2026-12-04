@@ -1,5 +1,5 @@
 // Write a recursive function fact(n) that returns n! . Read n and print the result.
-// INPUT 5 OUTPUT 5! = 120
+// INPUT 5 OUTPUT  5! = 120
 # include<stdio.h>
 int fact(int n){
     if(n==0||n==1) return 1;
